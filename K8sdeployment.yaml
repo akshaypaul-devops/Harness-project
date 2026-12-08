@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: harness-calculator
+  labels:
+    app: harness-calculator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: harness-calculator
+  template:
+    metadata:
+      labels:
+        app: harness-calculator
+    spec:
+      containers:
+        - name: calculator
+          image: <+artifact.image>
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 5000
