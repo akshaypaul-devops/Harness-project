@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: calculator
-          image: {{.Values.image}}
+          image: mrmysteriouss/harness-calculator:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
