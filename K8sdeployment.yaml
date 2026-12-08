@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: calculator
-          image: <+artifact.image>
+          image: {{.Values.image}}
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
